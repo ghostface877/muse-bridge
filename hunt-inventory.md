@@ -12,16 +12,17 @@ Counts and file names only. No wallet addresses, victim details, names, or dolla
 
 ## 2) Case database organisation
 - Folder: cases/ — 28 case folders total
-- 3 qualifying candidate folders (CANDIDATE- prefix), 4 already-charged million-case folders (MILLION- prefix), 13 PAY- folders, 5 RANK- folders, 1 DEMO-TEST, 1 learned/ folder
+- 3 qualifying candidate folders (CANDIDATE- prefix), 4 already-charged million-case folders (MILLION- prefix — 4 platforms of 1 case), 14 PAY- folders, 5 RANK- folders, 1 DEMO-TEST, 1 learned/ folder — 3+4+14+5+1+1 = 28
 - Each candidate folder holds: dossier.md, evidence.json, wallet-verification.json, safe-dive.json, deep-dive.json/md, ic3-report.md, payout.json, dossier.json
 - evidence.json fields: case, target, type, loss, notes, checked_utc, sources, domain_rdap_error, dns_a, mx, txt, ns, crt_sh_error, wayback, wayback_count, risk_score_0_100, risk_reasons
 - hunt_state.json fields: checks_in_cycle, cycle, last_check_utc, next_upgrade_at, prior_baseline, qualifying_candidate_found, upgrade_rule, upgrades[], qualifying_case, qualifying_candidate, note, last_v5_run_utc
 
 ## 3) Counts only
 - Cases checked: Track A 1640+, Track B 131, Track C 11, current v5 cycle 23, link-discovery 50+
-- Thrown out / deleted: all non-qualifying cases in this hunt — no sub-threshold case folders kept
+- Thrown out / deleted: all non-qualifying cases in this hunt — no confirmed sub-threshold case folders kept
 - Candidates: 3 qualifying not-yet-charged candidates
-- Already charged: 1 large already-charged case found in the first million hunt, plus 6 more already-charged cases found in the upgraded scan — 7 total, all skipped as whistleblower opportunities
+- Already charged: 7 total — 1 case held in the 4 MILLION- folders, plus 6 more with no case folders, listed in payout_hunter3.py and exclusions.json. All skipped as whistleblower opportunities
+- PAY- / RANK- folders: 14 + 5 unverified leads, not confirmed cases. Every PAY- and RANK- evidence.json has an empty loss field — no amount was ever verified for any of them, so none was confirmed sub-threshold. PAY- folders are payout_hunter2 leads; RANK- folders are ranked leads. Kept as leads until verified or deleted on Cody's yes
 
 ## 4) Proudest hunts (no amounts/names here)
 - Hunt 1: First million-plus candidate found via the upgraded v4 hunter, after 50+ random phishing targets produced no verifiable amount. Proved the upgrade rule works — SEC/CFTC enforcement first, crypto total_received before domain checks.
