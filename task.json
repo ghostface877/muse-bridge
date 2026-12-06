@@ -1,1 +1,1 @@
-{"id": 5, "code": "print(\"Task 5 - background mode works!\")\nprint(\"Bridge is running in the background, prompt is back\")\nprint(\"Muse can send code and a-Shell runs it without blocking you\")\n"}
+{"id": 6, "code": "import time\nprint(\"VERIFICATION TASK 6\")\nprint(\"Time in a-Shell:\", time.strftime(\"%H:%M:%S\"))\nprint(\"If Muse can read this back on GitHub, the two-way loop is 100% working\")\n"}
