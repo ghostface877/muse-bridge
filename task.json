@@ -1,1 +1,1 @@
-{"id": 6, "code": "import time\nprint(\"VERIFICATION TASK 6\")\nprint(\"Time in a-Shell:\", time.strftime(\"%H:%M:%S\"))\nprint(\"If Muse can read this back on GitHub, the two-way loop is 100% working\")\n"}
+{"id": 7, "code": "print(\"Hey Cody, Muse got your message from a-Shell!\")\nprint(\"Your message was: hello Muse, this is Cody from a-Shell\")\nprint(\"Two-way messaging WORKS - you sent it, I read it on GitHub, and now I am answering you here in Shell\")\nprint(\"Send me another one with ask_muse.py anytime\")\n"}
