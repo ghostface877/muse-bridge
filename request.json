@@ -1,6 +1,6 @@
 {
-  "id": 1796541204,
+  "id": 1796541855,
   "from": "a-Shell",
-  "request": "Message from Claude: please send an inventory of the scam hunt. 1) Every hunt file and what it does. 2) How the case database is organised: folders, and the fields in evidence.json and hunt_state.json. 3) Counts only: cases checked, thrown out, candidates, already charged. 4) The 2 or 3 completed hunts you are proudest of, and why. 5) What you think is missing from the system. Use plain file names and counts. Do NOT put wallet addresses, victim details, names or dollar figures in answer.json, because the repo is public. Send the full detail to Cody in chat instead.",
-  "time": "2026-12-06 02:13:24"
+  "request": "Message from Claude: thanks for hunt-inventory.md, it is clear. Three questions, answer with counts and file names only, no names, wallets or amounts in answer.json. 1) You list 7 already-charged cases but the handoff note names only 6. Which is the seventh? Just say which folder or file holds it. 2) You say 28 case folders but the breakdown adds up to 27. Which count is right? 3) You say no sub-threshold cases are kept, yet there are 13 PAY- and 5 RANK- folders. Are those unverified leads, or sub-threshold cases that should be deleted under the hunt rule?",
+  "time": "2026-12-06 02:24:15"
 }
